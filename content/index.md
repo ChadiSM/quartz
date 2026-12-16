@@ -1,4 +1,4 @@
-# 🧑‍💻 Chadi
+# Chadi
 > **Desarrollador Web (DAW) con especilización en ciberseguridad**
 
 Aquí puedes explorar mis proyectos de desarrollo software, así como mis análisis e investigaciones en Ciberseguridad (Red Team / Blue Team).
