@@ -9,12 +9,12 @@
 - ##### We now have a new file called  trivy-fs-high-crit.json with only the high and critical vulnerabilities. As well we can see in our terminal the output of our scan
 ![[Pasted image 20261216151017.png]]
 
-- ##### Let's look closer in the critical ones
+- ##### Let's look closer at the critical ones
 ![[Pasted image 20261216151556.png]]
 ![[Pasted image 20261216151941.png]]
 
 - ##### Seems like we only have critical vulnerabilities in our package-lock.json
-- ##### At this point we need to know what is about CVE-2023-46233 so let's take a look 
+- ##### At this point we need to know what is about CVE-2023-46233 is about, so let's take a look
 ![[Pasted image 20261216152047.png]]
 - ##### Crypto-js
 - ###### CVE-2023-46233
@@ -32,18 +32,23 @@
 - ##### Trivy got us 1103 dependencies and libraries from third party we use purl because in trivy it's like the id of each one
 ![[Pasted image 20261216161439.png]]
 
-- ##### We can look about crypto.js and find who depends on it and what crypto.js depends on
+- ##### We can up  crypto.js and find  what depends on it and what crypto-js depends on
 ![[Pasted image 20261216161549.png]]
 ![[Pasted image 20261216161654.png]]
 
-- ##### Our job as devsecops is to know if the vulnerability actually exists in our project so let's search for PBKDF2 
+- ##### Our job as DevSecOps is to check if the vulnerability actually affects our project, so let's search for PBKDF2 
 ![[Pasted image 20261216165536.png]]
 ![[Pasted image 20261216165414.png]]
 
 - ##### We now see clearly that it is only the package file and not in the source code
 
+###### Resume Ticket: Transitive dependency (crypto-js@3.3.0, CVE-2023-46233, CRITICAL)
+###### Impact: It's not reachable in app/ PBKDF2 is never used  in the source code
+###### Remediation: We should update crypto-js >=4.2.0.
+
+
 ## Secure Gate
 
-- ##### As we do before we create a file with set of rules the same commands we already use manually but now we are going to automate them
+- ##### As we did before we create a file with set of rules the same commands we already used manually but now we are going to automate them
 ![[Pasted image 20261216162913.png]]
 

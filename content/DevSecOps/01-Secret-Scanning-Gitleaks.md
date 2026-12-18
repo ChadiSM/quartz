@@ -69,13 +69,13 @@
 - ##### Once we have the baseline we can simulate a developer trying to push a secret key  into our repository and rescan to see if we can catch the leak
 ![[Pasted image 20261216132108.png]]
 
-## Secure Gateway
+## Security Gate
 
 - ##### Now I will create the file ``workflows`` where we are going to be able to  start automating processes
 ![[Pasted image 20261216142142.png]]
 
 - ##### We are going to use name to name our rule
-- ###### On: if for what branches are we going to protect 
+- ###### On: if for which branches are we going to protect 
 - ###### In the next step we find permissions and always we want to make sure least privileges its set so only for read content
 - ###### On the other hand in jobs section we set the virtual machine where we are going to prove that no leaks are pushed it this case we have ubuntu-latest
 - ###### Last but not least we are goint to set the following steps and what configuration we are goint to use besides to use the secret token of github because is temporally and a good practice

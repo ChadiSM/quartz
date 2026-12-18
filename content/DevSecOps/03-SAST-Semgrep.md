@@ -1,6 +1,6 @@
 
 --------
-- ##### Today we start with SAST and we are going to use Semgrep as a tool to scan our project
+- ##### Today we start with SAST and we are going to use Semgrep as a tool to scan our project.
 ![[Pasted image 20261217124438.png]]
 ![[Pasted image 20261217124715.png]]
 
@@ -10,10 +10,10 @@
 - ###### --output /path: We choose where we will save our output
 - ###### --exclude: We want to exclude files like node_modules because they are too big and it's job for trivy and his function to scan libraries and dependencies 
 
-- ##### At the first scan semgrep give back us a amount of data that we need to filtrate for what we are interested for so let's begin 
+- ##### At the first scan semgrep give back us a amount of data that we need to filtrate for what we are interested for so let's begin .
 ![[Pasted image 20261217130452.png]]
 
-- ##### I want to check out run-shell-injection and -express-sequelize-injection
+- ##### I want to check out run-shell-injection and -express-sequelize-injection.
 ![[Pasted image 20261217130638.png]]
 - ##### If we go back to our scan semgrep-app.json  and filtering for "run-shell-injection" we can take a look to the message semgrep is given us to know why is vulnerable and how to fix it as well semgrep show us the path we need 
 ![[Pasted image 20261217132650.png]]
@@ -26,7 +26,7 @@
    - ###### Error: the use of ${{ github.ref_name }} instead of use and intermediate environment variable with env
    - ###### Mitigation: Double quotes the environment variable like this "$ENVVAR"
 
-- ###### As we know how can fix it let's go to make it and rescan update-challenges-ebook.yml
+- ###### As we know how can fix it let's go to make it and rescan update-challenges-ebook.yml.
 ![[Pasted image 20261217141033.png]]
 
 - ##### Now we can scan the file and see if it's work
@@ -46,7 +46,7 @@
 - ###### Adversaries could execute system commands, read edit or delete our records from the database
 - ###### Mitigation input validation 
 
-- ######  We can apply our input validation  this way and rescan our file making sure we did well
+- ######  We can apply our input validation  this way and rescan our file making sure we did well.
 ![[Pasted image 20261217145001.png]]
 ![[Pasted image 20261217145026.png]]
 
